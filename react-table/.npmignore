@@ -1,0 +1,26 @@
+# Source files (already included via 'files' in package.json)
+src/
+tsconfig.json
+tsup.config.ts
+
+# Development
+node_modules/
+.pnpm-store/
+pnpm-lock.yaml
+
+# Build artifacts
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
